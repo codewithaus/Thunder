@@ -4,3 +4,4 @@
 !**/.env.example
 **/dist/
 **/npm-debug.log*
+**/Credentials.md
