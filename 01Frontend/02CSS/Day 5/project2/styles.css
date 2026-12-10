@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+}
+.first
+{
+    border-radius: 50%;
+    height: 60vh;
+    width: 60vh;
+    background-color: red;
+    margin: auto;
+    margin-top: 20vh;
+}

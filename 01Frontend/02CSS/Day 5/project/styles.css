@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+}
+
+.first, .third
+{
+    display: inline-block;
+    background-color: crimson;
+    height: 40vh;
+    width: 25vw;
+    
+}
+.second, .fourth
+{
+    display: inline-block;
+    background-color: crimson;
+    height: 40vh;
+    width: 62vw;
+    margin-left: 10vw;
+}
+.third, .fourth{
+    
+    margin-top: 20vh;
+}

@@ -1,0 +1,16 @@
+{
+  "name": "day-03",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Kishan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.0",
+    "validator": "^13.15.35"
+  }
+}

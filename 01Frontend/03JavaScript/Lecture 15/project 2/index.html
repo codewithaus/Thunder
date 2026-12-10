@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* Search Section */
+        .search-container {
+            display: flex;
+            gap: 12px;
+            width: 100%;
+            max-width: 450px;
+            margin-bottom: 2rem;
+        }
+
+        .city-input {
+            flex: 1;
+            padding: 0.8rem 1.2rem;
+            border: none;
+            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: #ffffff;
+            font-size: 1rem;
+            outline: none;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .city-input::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .city-input:focus {
+            background: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 0 15px rgba(255,255,255,0.1);
+        }
+
+        .search-btn {
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 30px;
+            background: #00c6ff;
+            background: -webkit-linear-gradient(to right, #0072ff, #00c6ff);
+            background: linear-gradient(to right, #0072ff, #00c6ff);
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 15px rgba(0, 198, 255, 0.3);
+        }
+
+        .search-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 198, 255, 0.4);
+        }
+
+        .search-btn:active{
+            transform: scale(0.96);
+        }
+
+        /* Weather Data Container */
+        #root {
+            width: 100%;
+            max-width: 450px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Main Weather Card Template */
+        .weather-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+        }
+
+        .city-name {
+            font-size: 1.8rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .weather-icon {
+            width: 100px;
+            height: 100px;
+            margin: 0.5rem 0;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+        }
+
+        .temperature {
+            font-size: 3.5rem;
+            font-weight: 300;
+            margin-bottom: 0.5rem;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            text-transform: capitalize;
+            color: #e0e0e0;
+        }
+
+        /* Extra Details Grid */
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .detail-box {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .detail-label {
+            font-size: 0.85rem;
+            color: #b0bec5;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .detail-value {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>SkyCast Weather</h1>
+
+    <div class="search-container">
+        <input type="text" id="city-input" class="city-input" placeholder="Enter city name..." autocomplete="off">
+        <button id="search-btn" class="search-btn">Search</button>
+    </div>
+
+    <div id="root">
+        <div class="weather-card">
+            <h2 class="city-name">Mumbai, IN</h2>
+            <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather Icon" class="weather-icon">
+            <div class="temperature">28°C</div>
+            <div class="description">Moderate Rain</div>
+        </div>
+
+        <div class="details-grid">
+            <div class="detail-box">
+                <span class="detail-label">Humidity</span>
+                <span class="detail-value">82%</span>
+            </div>
+            <div class="detail-box">
+                <span class="detail-label">Wind Speed</span>
+                <span class="detail-value">15 km/h</span>
+            </div>
+            <div class="detail-box">
+                <span class="detail-label">Pressure</span>
+                <span class="detail-value">1008 hPa</span>
+            </div>
+            <div class="detail-box">
+                <span class="detail-label">Feels Like</span>
+                <span class="detail-value">31°C</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="./first.js"></script>
+</body>
+</html>

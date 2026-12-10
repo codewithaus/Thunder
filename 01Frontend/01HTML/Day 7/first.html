@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styling.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 id="heading">Learn C++ from Coder Army</h1>
+        <hr>
+        <nav>
+           <ol class="links">
+               <li><a href="#introduction">Introduction</a></li>
+               <li><a href="#compiler">Compiler</a></li>
+               <li><a href="#array">Array</a></li>
+               <li><a href="#tree">Tree</a></li>
+               <li><a href="#graph">Graph</a></li>
+           </ol>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+
+        <section id="introduction">
+        <h2><u>Introduction To C++</u></h2>
+        <pre>C++ is a powerful general-purpose programming language that was developed as an extension of the C programming language by Bjarne Stroustrup in the early 1980s.C++ is widely used for system/software development,game development,and applications that require high preformance.
+        </pre>
+
+        <h3>Features of C++</h3>
+        <ul>
+            <li>Object-Oriented:C++ supports object oriented programming (OOP) principles,allowing for the creation of classes and objects.This helps in organizing the code and promoting reusability.</li>
+            <li>Rich Standard Library:C++ provides a rich set of built-in functions and libraries,which can significantly reduce the development time.</li>
+            <li>Performance:C++ offers lox-level memory manipulation,allowing developers to optimize performance-critical aplications.</li>
+            <li>Portability:C++ programs can be compiled and run on various platforms without significant modifications.</li>
+            <li>Compatibility with C:C++ is compatible with C,allowing for the integration of existing C code.</li>
+        </ul>
+
+        <h2>Basic Syntax</h2>
+       <pre>
+          <code>
+            #include&lt;isotream&gt;
+            using namespace std;
+
+            int main()
+            {
+                cout &lt;&lt; "Hello, world" &lt;&lt; endl;
+                return 0;
+            }
+          </code>
+       </pre>
+        <ul>
+            <li>#include&lt;iostream&gt;: This includes the input/output stream library,allowing the use of cout for output an cin for input.</li>
+            <li>using namespace std;: This line allows access to the standard library features without prefixing them with std;</li>
+            <li>int main(): The entry point of every C++ program.</li>
+            <li>cout: Used for outputing data to the console.</li>
+            <li>return 0;: Indicates that the program has ended successfully.</li>
+        </ul>
+
+        <h2>Applications of C++</h2>
+        <ol>
+            <li>System Software: C++ is used in developing operating system and system-level applications.</li>
+            <li>Game Development: Many game engines and games are written in C++ due to its performance and control over system resources.</li>
+            <li>Embedded Systems: C++ is often used in programming embbeded systems for devices like smartphones,appliances,and automative systems.</li>
+            <li>Web Browsers: Many web browsers,like Google Chrome,use C++ for performance-critical components.</li>
+        </ol>
+        </section>
+
+        <section id="compiler">
+        <h2><u>Online C++ Compiler</u></h2>
+        <iframe src="https://onecompiler.com/cpp" frameborder="0" height="500" width="100%" title="Online C++ Compiler"></iframe>
+        </section>
+
+        <br><br>
+
+        <section id="array">
+        <h2><u>Introduction to Arrays</u></h2>
+        <h3>What is an Array?</h3>
+        <pre>An array is a data structure that stores a collection of elements,typically of the same data type.Arrays are used to store multiple values in a single variable,which allows for efficient data management and manipulation.</pre>
+        <img src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/20230726162247/Array-data-structure.png" height="200" width="400">
+
+        <h3>Characteristics of arrays</h3>
+        <ul>
+            <li>Fixed Size:The size of an array is defined when it is created and cannot be changed.</li>
+            <li>Indexed:Each element in an array is accssed using an index,which typically starts from 0.</li>
+            <li>Homogeneous Elements:All elements in an array must be of the same data type,such as integers,floats,or strings.</li>
+        </ul>
+
+        <h3>Types of Array</h3>
+           <ol>
+            <li>One-Dimensional Arrays:A linear list of elements,where each element can be accessed by a single index.
+                <ul>
+                    <li style="list-style-type: circle;">Example:int numbers[5];(stores 5 integers)</li>
+                </ul>
+            </li>
+            <li>Multi-Dimensional Arrays:Arrays with more than one dimension,commonly used for matrices and tables.
+                <ul>
+                    <li style="list-style-type: circle;">Example:int matrix[3][3];(a 3*# matrix of integers)</li>
+                </ul>
+            </li>
+            <li>Dynamic Array:Arrays that can change size during program execution,typically implemented using data structures like lists</li>
+           </ol>
+        
+        <h2>Tutorial for Array</h2>
+        <table border="1">
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/moZNKL37w-s" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/9_B6TmAHveU" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/567332frcF0" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+            </tr>
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/0Hwpzd-bSck" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/w2HOAYymS3A" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/hUdqNPhXOh4" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+            </tr>
+        </table>
+        </section>
+
+        <br><br>
+
+        <section id="tree">
+        <h2><u>Introduction to Trees</u></h2>
+        <p>A tree is a hieracrchical data structure that contains of nodes connected by edges.Each tree has a single root node at the top,from which all other nodes branch out.Nodes can have zero or more child nodes,and each child node can further branch out into more nodes.Tree are commonly used to represent hierarchical relationships,such as file system or organization structures.</p>
+        <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240415185343/tree-data-structure-banners-(2).webp" height="200" width="400">
+
+        <h3>Characteristics of Trees</h3>
+        <ul>
+            <li>Root Node:The topmost node in a tree,which has no parent.</li>
+            <li>Child Node:A node that is a descendant of another node.</li>
+            <li>Parent Node:A node that has one or more child nodes.</li>
+            <li>Leaf Node:A node that has no children.</li>
+            <li>Depth:The number of edges from the root node to a specific node.</li>
+            <li>Height:The number of edges on the longest path from a node to a leaf.</li>
+        </ul>
+
+        <h3>Types of trees</h3>
+        <ol>
+            <li>Binary Tree:Each node has at most two children,referred to as the left and right children.</li>
+            <li>Binary Search Tree(BST):A binary tree where the left child contains only  one node with values less than the parent node,and the right child contains only nodes with values greater than the parent node.</li>
+            <li>AVL Tree:A self-balancing binary search tree where the difference in heights between the left and the right sudtrees is at most one.</li>
+            <li>Red-Black Tree:A balanced binary search tree with an additional property that ensures the tree remains balanced during insertions and delections.</li>
+            <li>Artificial Intelligence:Trees,such as decision trees,are used in AI algorithms for decision-making processes.</li>
+        </ol>
+
+        <h2>Tutorial for Tree</h2>
+          <table border="1">
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/_b0bfpO3b4I" frameborder="0" height="315" width="500" allowfullscreen></iframe>
+                <td><iframe src="https://www.youtube.com/embed/P30p5jYsiDc" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/pMHXL46exp4" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+            </tr>
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/Sxb152a5Am8" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/TvfGWVAv_cc" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/ytesTkCa3wk" frameborder="0" height="315" width="500" allowfullscreen></iframe></td></td>
+            </tr>
+          </table>
+          </section>
+
+          <br><br>
+
+          <section id="graph">
+          <h2><u>Introduction to Graphs</u></h2>
+          <p>A graph is a data structure that consists of a set of vertices (or nodes) and a set of edges that connect pairs of vertices. Graphs are used to represent relationships or connections between various entities and are fundamental in computer science for modeling complex networks, such as social networks, transportation systems, and communication networks.</p>
+          <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240403150314/graph-data-structure.webp" height="200" width="400">
+
+          <h3>Characteristics of Graphs</h3>
+          <ul>
+            <li>Vertices (Nodes): The fundamental units of a graph, representing entities in the graph.</li>
+            <li>Edges: Connections between pairs of vertices, which can be directed (one-way) or undirected (two-way). </li>
+            <li>Degree: The number of edges connected to a vertex.</li>
+            <li>Cycle: A path that starts and ends at the same vertex without repeating any edges.</li>
+            <li>For directed graphs, a vertex can have an in-degree (number of incoming edges) and an out-degree (number of outgoing edges).</li>
+          </ul>
+
+          <h3>Types of Graphs</h3>
+          <ol>
+            <li>Directed Graph (Digraph): A graph where the edges have a direction, indicating the relationship flows from one vertex to another.</li>
+            <li>Undirected Graph: A graph where the edges do not have a direction, indicating a two-way relationship between vertices.</li>
+            <li>Weighted Graph: A graph where each edge has an associated weight or cost, often used to represent distances or costs in a network.</li>
+            <li>Unweighted Graph: A graph where all edges are treated equally, without any weights.</li>
+            <li>Cyclic Graph: A graph that contains at least one cycle.</li>
+            <li>Acyclic Graph: A graph that does not contain any cycles, such as a tree</li>
+          </ol>
+
+          <h3>Applications of Graphs</h3>
+          <ol>
+            <li>Social Networks: Graphs are used to model relationships and interactions between individuals or entities in social media platforms.</li>
+            <li>Transportation Networks: Graphs represent roads, intersections, and routes in transportation systems, helping optimize travel and logistics.</li>
+            <li>Web Page Link Analysis: The structure of the web can be represented as a graph, with web pages as vertices and hyperlinks as edges, enabling search engines to analyze and rank pages.</li>
+            <li>Network Flow: Graphs are utilized in flow networks to model the flow of resources, such as electricity or data, through a network.</li>
+          </ol>
+
+          <h3>Tutorials for Graphs</h3>
+          <table border="1">
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/gGlfzqPT-hE" frameborder="0" height="315" width="500" allowfullscreen></iframe>
+                <td><iframe src="https://www.youtube.com/embed/Vtu7qgF0ksw" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/oz1EaP_Bw4s" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+            </tr>
+            <tr>
+                <td><iframe src="https://www.youtube.com/embed/1pL11W_0H2g" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/lUXl7GnH9xk" frameborder="0" height="315" width="500" allowfullscreen></iframe></td>
+                <td><iframe src="https://www.youtube.com/embed/6DCnv6Q3iwk" frameborder="0" height="315" width="500" allowfullscreen></iframe></td></td>
+            </tr>
+          </table>
+          </section>
+          <br><br>
+    </main>
+
+    <hr>
+
+    <footer>
+        <h2 style="text-align: center;">"Ideas are everywhere.The hard part is finding the one that actually works."</h2>
+        <ul>
+            <li><a href="http://127.0.0.1:3000/Day 7/pro.html?Usefull_%3F=yes&doing_wrong%3F=information+is+missing&feedback=You+are+doing+good+but+you+have+to+make+a+different+version+of+it&user_name=Kishan+dubey&user_contact=83264862374&user_emailID=dii%40gmail.com">Give us feedback</a></li>
+            <li><a href="http://127.0.0.1:3000/Day 7/more.html?serverWindowId=26992de7-96dd-45be-a1b1-904758ba3a1e">Want to know more About us</a></li>
+            <li><a href="http://127.0.0.1:3000/Day 7/contact.html?serverWindowId=c327cda3-4cb8-42b0-960b-e1302a1ed5e6">Contact Us</a></li>
+        </ul>
+        <br><br>
+        <p>&copy;All Rights are reserved by The Goofers</p>
+    </footer>
+</body>
+</html>

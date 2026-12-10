@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count Down</title>
+    
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+  
+            /* Tumhara wahi space animation background yahan aayega */
+            background: 
+                radial-gradient(circle at 80% 20%, rgba(255, 0, 128, 0.219), transparent 50%),
+                radial-gradient(circle at 30% 70%, rgba(0, 255, 200, 0.25), transparent 50%),
+                linear-gradient(135deg, #020017 0%, #09092e 50%, #1b022b 100%);
+
+            background-size: 200% 200%;
+            animation-name: grading;
+            animation-duration: 5s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes grading {
+            0%{
+                background-position: 0% 50%;
+            }
+            50%{
+                background-position: 100% 50%;
+            }
+            100%{
+                background-position: 0% 50%;
+            }
+        }
+
+        h1 {
+            color: rgba(255, 255, 255, 0.39);
+            font-size: 4rem;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        /* Timer card container */
+        .timer-container {
+        text-align: center;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 10px 40px 40px 40px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Text outline config */
+        .timer-display {
+            font-size: 4rem;
+            font-weight: bold;
+            color: transparent;
+            -webkit-text-stroke: 1px #00ffc8;
+            filter: drop-shadow(0 0 8px rgba(0, 255, 200, 0.5));
+            margin-bottom: 30px;
+        }
+
+        /* Buttons layout */
+        .button-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn {
+            background: transparent;
+            border: 2px solid #ff007f;
+            color: #ff007f;
+            padding: 10px 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #ff007f;
+            color: #000;
+            box-shadow: 0 0 15px #ff0080;
+            transform: translate(0px, -2px);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <div class="timer-container">
+        <h1>Olympic 2028 Countdown Timer</h1>
+  
+        <div class="timer-display" id="display">00:00:00.00</div>
+  
+        <div class="button-group">
+            <button class="btn" id="startBtn">Start</button>
+            <button class="btn" id="stopBtn">Stop</button>
+            <button class="btn" id="resetBtn">Reset</button>
+        </div>
+    </div>
+
+
+    <script>
+        let countDownTimer = null;
+
+        // Current date ka timestamp
+        function startTimer() {
+
+            clearInterval(countDownTimer);
+
+            countDownTimer =  setInterval(() => {
+                let currentTimestamp = Date.now();
+                let OlympicTimeStamp = new Date(2028,6,14).getTime();
+
+                let remainingTime = (OlympicTimeStamp - currentTimestamp);
+
+                let hours = Math.floor(remainingTime / (1000*60*60));
+                remainingTime %= 1000*60*60;
+
+                let minutes = Math.floor(remainingTime / (1000*60));
+                remainingTime %= 1000*60;
+
+                let seconds = Math.floor(remainingTime / 1000);
+                remainingTime %= 1000;
+
+                let milliSeconds = Math.floor(remainingTime);
+
+                // Formatting Time
+                let hstr = hours.toString().padStart(2, '0');
+                let mstr = minutes.toString().padStart(2, '0');
+                let Sstr = seconds.toString().padStart(2, '0');
+                let Mstr = Math.floor(milliSeconds / 10).toString().padStart(2, '0');
+            
+
+                let display = document.querySelector('#display');
+                display.textContent = `${hstr}:${mstr}:${Sstr}.${Mstr}`;
+
+            }, 40);
+        }
+
+                // Button mein Jaan Dalo
+                // For stop button
+                const Stop = document.querySelector("#stopBtn");
+
+                  Stop.addEventListener('click', ()=>{
+                  clearInterval(countDownTimer);
+                  
+                  let resume = document.querySelector('#startBtn');
+                  resume.textContent = "Resume";
+                  
+                  window.alert("You Stoped the Timer!");
+                });
+
+                // For start Button
+                const Start = document.querySelector('#startBtn');
+
+                Start.addEventListener('click', ()=>{
+                    startTimer();
+
+                    Start.textContent = "Start";
+                });
+
+                // For reset button
+                const Reset = document.querySelector('#resetBtn');
+
+                Reset.addEventListener('click', ()=>{
+                    const display = document.querySelector('#display');
+                    display.textContent = "00:00:00.00";
+                    clearInterval(countDownTimer);
+                });
+
+
+    </script>
+</body>
+</html>

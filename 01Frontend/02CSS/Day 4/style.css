@@ -1,0 +1,43 @@
+h1{
+    background-color: aqua;
+    width: 50vw;
+    height: 50vh;
+    border: pink solid 7px;
+    border-radius: 10px;
+    padding: 10px 20px 30px 40px;
+    margin: 20px 50px 20px 50px;
+}
+
+body{
+    background-color:blanchedalmond;
+}
+
+ul{
+    background-color: blueviolet;
+    color: burlywood;
+    font-family: 'Courier New', Courier, monospace;
+    border-style: solid;
+    border-width: 4px;
+    border-color: rgb(190, 110, 35);
+    font-size: 20px;
+    padding: 50px;
+}
+
+p{
+    border-style: solid;
+    color: rgb(248, 1, 137);
+    background-color: aqua;
+    border-width: 4px;
+    border-color: rgb(10, 8, 27);
+    padding: 10px;
+}
+
+h3{
+    background-color:aquamarine;
+    /* border-left-width: 15px;
+    border-left-style: solid;
+    border-left-color: blueviolet; */
+    border-width: 10px 20px 30px 40px;
+    border-color: salmon;
+    border-style: solid;
+}

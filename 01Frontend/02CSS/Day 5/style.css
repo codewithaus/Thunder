@@ -1,0 +1,38 @@
+.first
+{
+    display: inline;
+    background-color: orange;
+    height: 200px;
+    width: 150px;
+    margin: 40px;
+}
+
+.second
+{
+    background-color: aqua;
+    height: 200px;
+    width: 250px;
+    margin: 40px;
+}
+
+span
+{
+    display: inline-block;
+    background-color: green;
+    height: 200px;
+    width: 250px;
+    margin: 40px;
+}
+
+/* Display Properties */
+
+/* Block element
+height, width, margin */
+
+/* Inline element
+height width nahi de sakte. 
+margin sirf horizontal hi milega */
+
+/* Inline-Block element
+behave karega inline jaisa but hum usme height and width fix karsakte 
+hain basically jo block mein ho sakta hai vo isme bhi ho sakta hai */

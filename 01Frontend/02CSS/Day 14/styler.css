@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    padding: 10rem;
+}
+
+.container{
+    height: 100%;
+    width:100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 4rem;
+}
+
+.box{
+    background-color: orange;
+    font-size: 2rem;
+    border: 5px solid black;
+    height: 200px;
+    width: 200px;
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: linear;
+}
+
+.box1:hover{
+    transform: rotateX(60deg);
+}
+
+.box2:hover{
+    transform: rotateY(40deg);
+}
+
+.box3:hover{
+    transform: rotateZ(45deg);
+}
+
+.box4:hover{
+    transform: translateX(200px);
+}
+
+.box5:hover{
+    transform: translateY(-50px);
+}
+
+.box6:hover{
+    transform: perspective(80px) translateZ(200px);
+}
+
+.box7:hover{
+    transform: scaleX(2);
+}
+
+.box8:hover{
+    transform: scaleY(2);
+}
+
+.box9:hover{
+    transform: perspective(300px) rotateY(45deg) scaleZ(2);
+}

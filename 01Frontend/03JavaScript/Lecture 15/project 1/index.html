@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Viewer</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #f0f6fc;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            font-weight: 600;
+        }
+
+        /* Search and Filter Section */
+        .controls-container {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 2.5rem;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .input-field {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            color: #f0f6fc;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .input-field:focus {
+            border-color: #58a6ff;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            background-color: #238636;
+            color: #ffffff;
+            border: 1px solid rgba(240, 246, 252, 0.1);
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn:active{
+            transform: scale(0.96);
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #2ea44f;
+        }
+
+        /* Profiles Grid Container */
+        #root {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        /* Profile Card Style (JS se dynamic content add karne ke liye) */
+        .profile-card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+            border-color: #8b949e;
+        }
+
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 2px solid #58a6ff;
+            margin-bottom: 1rem;
+            object-fit: cover;
+        }
+
+        .profile-name {
+            color: #f0f6fc;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .profile-username {
+            color: #8b949e;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: block;
+            text-decoration: none;
+        }
+
+        .profile-username:hover {
+            text-decoration: underline;
+            color: #58a6ff;
+        }
+
+        .view-btn {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background-color: #21262d;
+            color: #c9d1d9;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: background-color 0.2s;
+        }
+
+        .view-btn:hover {
+            background-color: #30363d;
+            border-color: #8b949e;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>GitHub Profiles</h1>
+
+    <div class="controls-container">
+        <input 
+            type="number" 
+            id="profile-count" 
+            class="input-field" 
+            placeholder="Enter number of profiles..." 
+            min="1" 
+        >
+        <button id="search-btn" class="btn">Search</button>
+    </div>
+    
+    <div id="root">
+        <div class="profile-card">
+            <img src="https://avatars.githubusercontent.com/u/9919?v=4" alt="Avatar" class="profile-avatar">
+            <h3 class="profile-name">GitHub Admin</h3>
+            <a href="#" class="profile-username">@github</a>
+            <a href="#" target="_blank" class="view-btn">View Profile</a>
+        </div>
+    </div>
+
+    <script src="./first.js"></script>
+</body>
+</html>

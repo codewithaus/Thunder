@@ -1,0 +1,47 @@
+/* h1{
+    color: orange;
+    text-align: justify;
+    background-color: aqua;
+} */
+
+/* text align: left, right, center, justify */
+
+/* .container{
+    background-color: aqua;
+    text-align: center;
+}
+
+h1, p{
+    background-color: red;
+    width: 500px;
+} */
+
+/* p{
+    background-color: lightcoral;
+    text-align-last: justify;
+} */
+/* text-align-last: justify; */
+
+/* h1{
+    direction: rtl;
+    unicode-bidi: bidi-override;
+} */
+
+/* span{
+    vertical-align:sub and super;
+} */
+
+/* h1{
+    text-decoration-line:overline underline;
+    text-decoration-color: aqua;
+    text-decoration-style: double;
+    text-transform: capitalize;
+} */
+
+/* p{ */
+    /* text-indent: 200px;
+    letter-spacing: 1px;
+    line-height: 25px;
+    word-spacing: 5px;
+    white-space:pre-wrap; */
+/* } */

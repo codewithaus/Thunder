@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <main>
+        <fieldset>
+            <legend><h1>IIT JEE Registration Form</h1></legend>
+            <br>
+         <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="student_name" required>
+
+            <br>
+            <br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="emailID" required>
+
+            <br>
+            <br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="contact">
+
+            <br>
+            <br>
+
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="Password" required>
+
+            <br>
+            <br>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="Gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="Gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="Gender" value="other">
+            <label for="other">Other</label>
+
+            <br>
+            <br>
+
+            <label for="birth">Date of Birth:</label>
+            <input type="date" id="birth" name="Date_of_Birth" min="2001-1-1" max="2005-12-31" required>
+
+            <br>
+            <br>
+
+            <label for="schoolname">School Name:</label>
+            <input type="text" id="schoolname" name="school_name" required>
+
+            <br>
+            <br>
+
+            <label for="Board">Board:</label>
+            <select name="Board" id="Board">
+                <option disabled selected>Select your Board</option>
+                <option value="SEBA">SEBA</option>
+                <option value="ICSE">ICSE</option>
+                <option value="CBSE">CBSE</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <br>
+            <br>
+
+            <label for="pass">Year of Passing:</label>
+            <input type="number" id="pass" name="Year_of_Passing" min="2023" max="2025" required>
+
+            <br>
+            <br>
+
+            <label for="center">Exam-Center:</label>
+            <select name="Exam_Center" id="center">
+                <option disabled selected>Select Exam Center</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Kolkata">Kolkata</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Guwahati">Guwahati</option>
+                <option value="Goa">Goa</option>
+            </select>
+
+            <br>
+            <br>
+
+            <button>Register</button>
+         </form>
+       </fieldset>
+    </main>
+</body>
+</html>

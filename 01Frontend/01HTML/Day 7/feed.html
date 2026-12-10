@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+<body>
+    <main>
+     <fieldset>
+         <legend><h1>Share Anything With Us</h1></legend>
+         <form>
+             <label>Was that information usefull to you? :</label>
+             <input type="radio" id="yes" name="Usefull_?" value="yes">
+             <label for="yes">Yes</label>
+             <input type="radio" id="no" name="Usefull_?" value="no">
+             <label for="no">No</label>
+
+             <br><br>
+
+             <label><b>What we are doing wrong?</b></label>
+              <ol>
+                 <li><input type="checkbox" id="info" name="doing_wrong?" value="information is missing"> <label for="info">Information is not enough.</label></li>
+                 <li><input type="checkbox" id="teach" name="doing_wrong?" value="information is missing"> <label for="teach">Way of Teaching is not good.</label></li>
+                 <li><input type="checkbox" id="poor" name="doing_wrong?" value="information is missing"> <label for="poor">Poor Learnig Experience.</label></li>
+              </ol>
+             <label for="feed">Or else:</label>
+             <textarea name="feedback" id="feed" rows="5" cols="40" placeholder="Want to share anything else?"></textarea>
+             
+     </fieldset>
+
+     <fieldset>
+        <legend><h2>User Contact Info</h2></legend>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="user_name" required>
+
+             <br><br>
+
+            <label for="number">Phone number:</label>
+            <input type="tel" id="number" name="user_contact" required>
+
+             <br><br>
+
+            <label for="email">EmailID:</label>
+            <input type="email" id="email" name="user_emailID" required>
+            
+            <br><br>
+
+            <button>Submit</button>
+        </form>
+     </fieldset>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Ruby",
+    "accountNumber": 7943,
+    "city": "Noida",
+    "age": 30,
+    "balance": 3000
+  },
+  {
+    "name": "Rathee",
+    "accountNumber": 9087,
+    "city": "Delhi",
+    "age": 30,
+    "balance": 4500
+  }
+]

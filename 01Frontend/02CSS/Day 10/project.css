@@ -1,0 +1,289 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-between;
+    background-color:white;
+    /* padding: 1rem; */
+}
+
+h1 > img{
+    height:30px;
+    width: 35px;
+    border-radius: 4px;
+    padding-top: 15px;
+    transform: rotate(9deg);
+}
+
+#location{
+    margin-right: 2rem;
+    font-size: larger;
+    font-weight: 100;
+    cursor: pointer;
+}
+
+#icon{
+    font-size: small;
+    font-weight: 100;
+}
+
+.left{
+    margin-left: 4rem;
+    font-family: "Montserrat", sans-serif;
+    font-size: medium;
+    font-weight:lighter;
+}
+
+.search{
+    display: flex;
+    justify-content: start;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.searching{
+    width: 650px;
+    max-width: 60%;
+    height: 40px;
+    border-radius: 7px;
+    border-width: 0.1px;
+    margin-right: 23rem;
+
+}
+
+.search > button{
+    font-size: 0.8rem;
+    height: 26px;
+    margin-right: 6rem;
+    width: 70px;
+    border-radius: 5px;
+    cursor: pointer;
+    border-width: 0px;
+    background-color: rgb(236, 54, 54);
+    color: white;
+    font-weight: 100;
+}
+
+.search > button:hover{
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.61);
+    transform: translate(2px);
+    transition: 0.5s ease;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image:url(./movie\ reel.jpg);
+    background-repeat: no-repeat;
+    background-size:100% ;
+    /* background-position:unset; */
+    height: 15vh;
+    width: 100%;
+    padding-top: 3rem;
+    padding-bottom: 10rem;
+}
+
+.hero > h2{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2rem;
+}
+
+.hero > button{
+    color: white;
+    background-color: rgb(215, 46, 46);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.4rem;
+    border-width: 0px;
+    margin-top: 25px;
+    cursor: pointer;
+    transform: rotate(-6deg);
+}
+
+.hero > button:hover{
+    color: rgb(19, 40, 235);
+    transition: 0.5s ease;
+}
+
+.option1, .option2{
+    display: flex;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.sub_head{
+    background-color: rgb(230, 229, 229);
+    display: flex;
+    justify-content: space-around;
+}
+
+.a2, .a3, .a4, .a5, .a6, .a7, .a9, .a10, .a11{
+    margin-left: 2rem;
+}
+
+.option1{
+    margin-right: 17rem;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+}
+
+.option2{
+    font-family: "Montserrat", sans-serif;
+    font-size:15px;
+    margin-right: 40px;
+}
+
+.mover{
+    padding-left: 3rem;
+    padding-top: 4rem;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(73, 70, 70);
+}
+
+.images{
+    height: 300px;
+    width: 250px;
+    border-radius: 40px;
+    padding-left: 13px;
+    padding-top: 10px;
+}
+
+.card{
+    margin-left: 1.4rem;
+    height: 370px;
+    width: 300px;
+    border-radius: 20px;
+    background-color:whitesmoke;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.movies{
+    display: flex;
+    margin-top: 10px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style:none;
+}
+
+h3{
+    padding-left: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+
+.card:hover{
+    background-color:whitesmoke;
+    transform: translate(5px, 2px);
+    box-shadow: 8px 8px 10px rgba(0, 0, 0, 0.61);
+}
+
+.specs{
+    display: flex;
+    margin-left: 20px;
+    justify-content: space-between;
+    width: 250px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(102, 102, 102);
+    font-size: small;
+}
+
+.rating{
+    background: linear-gradient( to right, rgba(20,20,20,0.9), rgba(20,20,20,0));
+    color: white;
+    position: relative;
+    left: 32px;
+    bottom: 69px;
+    width: 145px;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.heart{
+    color: red;
+}
+
+/* @media (max-width:650px){
+    .logo{
+        flex-direction: column;
+    }
+} */
+
+.endl{
+    width: 80%;
+    padding-left: 10rem;
+}
+
+.endless{
+    margin-top: 7rem;
+}
+
+.best{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 5rem;
+    margin-left: 10rem;
+    color: rgb(65, 65, 65);
+}
+
+.container2{
+    display: flex;
+    margin-top: 1rem;
+}
+
+.events, .event{
+    height: 230px;
+    width: 240px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.event{
+    padding-left: 10rem;
+}
+
+.events{
+    padding-left: 6rem;
+}
+
+.your{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 5rem;
+    margin-left: 10rem;
+    color: rgb(65, 65, 65);
+}
+
+.pre{
+    width: 85%;
+    height: 100px;
+    padding-left: 8rem;
+    border-radius: 50px;
+}
+
+.premier{
+    margin-top: 10px;
+}
+
+.musics{
+    display: flex;
+}
+
+.mus1{
+    padding-left: 9rem;
+}
+
+.mus{
+    padding-left: 4rem;
+}
+
+.mus1, .mus{
+    height: 300px;
+    cursor: pointer;
+}

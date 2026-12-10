@@ -1,0 +1,16 @@
+body{
+    margin: 0;
+}
+.first{
+    display: inline-block;
+    height: 100vh;
+    width: 30vw;
+    background-color: green;
+}
+.sec{
+    display: inline-block;
+    height: 100vh;
+    width: 30vw;
+    background-color: orange;
+    margin-left: 38vw;
+}

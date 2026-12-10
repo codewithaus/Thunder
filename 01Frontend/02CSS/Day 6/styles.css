@@ -1,0 +1,43 @@
+.container{
+    background-color: bisque;
+    margin-left: 200px;
+    margin-top: 150px;
+    position: relative;
+    height: 1000px;
+}
+
+.box{
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+}
+
+.box1{
+    background-color: red;
+}
+.box2{
+    background-color: blue;
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    /* position: sticky;
+    left: 10px; */
+}
+.box3{
+    background-color: blueviolet;
+}
+.box3{
+    background-color: greenyellow;
+}
+.box4{
+    background-color: darkmagenta;
+}
+
+/* .box2:hover{
+    position: relative;
+    bottom: 10px;
+    color: rgb(255, 0, 85);
+    background-color: rgb(59, 153, 235);
+    left: 10px;
+    No changes can be done in position static
+} */

@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+}
+
+body{
+    background-color: rgb(244, 241, 249);
+}
+
+main{
+    margin-left: 130px;
+    margin-bottom: 10px;
+    padding-top: 30px;
+}
+.cart:hover{
+    background-color: whitesmoke;
+    transform: translate(2px);
+    box-shadow: 8px 8px 10px rgba(0, 0, 0, 0.61);
+}
+.cart{
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.Box{
+    display: inline-block;
+}
+
+.img{
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 200px;
+    width: 300px;
+    border-radius: 20px;
+}
+
+.Restaurant_name{
+    margin-left: 10px;
+    font-size: 15px;
+    font-weight:bold;
+}
+
+.Restaurant{
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.rating{
+    background-color: green;
+    color: white;
+    border-radius: 7px;
+    height: 15px;
+    width: 30px;
+    padding-bottom: 3px;
+    padding-left: 5px;
+    position: absolute;
+    right: 5px;
+    font-size: small;
+}
+
+.food{
+    position: relative;
+    margin-bottom: 10px;
+    color:grey;
+    margin-left: 10px;
+}
+.price{
+    position: absolute;
+    right: 5px;
+}
+
+.location{
+    position: relative;
+    margin-bottom: 5px;
+}
+.location_name{
+    margin-left: 10px;
+    color: grey;
+}
+.distance{
+    position: absolute;
+    right: 5px;
+    font-weight: bold;
+    font-size: small;
+}
+
+.image{
+    position: relative;
+}
+
+.off{
+    font-size: larger;
+    font-weight: bolder;
+    color: white;
+    background-color: rgba(50, 70, 250, 0.6);
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+}
+
+.first{
+    margin-left: 250px;
+}
+
+.brand{
+    color: rgb(220, 70, 70);
+    margin-right: 50px;
+    font-size:x-large;
+    /* position: relative;
+    right: 300px; */
+}
+
+.searching{
+    height: 50px;
+    width: 600px;
+    margin-right: 50px;
+    position: relative;
+    bottom: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+button{
+    height: 50px;
+    width: 100px;
+    position: relative;
+    bottom: 10px;
+    margin-right: 50px;
+    background-color: white;
+    border: none;
+    color: rgb(101, 97, 97);
+    font-size:20px ;
+    font-weight:100;
+}
+
+.head{
+    background-color:rgb(255,255,255);
+    height: 650px;
+}
+
+button:hover{
+    color: black;
+    transform: translate(2px);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.img3{
+    height: 30px;
+    width: 30px;
+    position: relative;
+    top: 5px;
+    right: 8px;
+}
+.sub_head{
+    /* position: sticky;
+    top: 0px; */
+    font-size: large;
+    color: grey;
+    margin-right: 50px;
+    border-bottom: solid;
+    border-bottom-width:thin;
+    border-bottom-color: white;
+    background-color: white;
+}
+
+.sub_head:hover{
+    color: lightcoral;
+    border-bottom-color: lightcoral;
+    transition: 0.5s ease;
+    cursor:pointer;
+}
+
+.second{
+    margin-top: 40px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    z-index: 1000;
+}
+
+.third{
+    position: relative;
+    height: 500px;
+    background-color:rgb(219, 217, 217);
+    margin-top: 30px;
+    z-index: 100;
+}
+
+.dining{
+    margin-left: 260px;
+}
+
+h6{
+    top:100px;
+    font-size: 20px;
+    font-weight: 100;
+    position: absolute;
+    left: 250px;
+    z-index: 1;
+}
+.collection{
+    position: absolute;
+    left: 250px;
+    font-size: 40px;
+    font-variant: small-caps;
+    font-weight: 100;
+    top: 10px;
+    z-index: 1;
+}
+#span_one{
+    margin-left: 150px;
+}
+span{
+    margin-left: 50px;
+    font-size:20px;
+    font-weight: 100;
+    color: rgb(190, 76, 76);
+}
+.play, .play_sec{
+    position: relative;
+    right: 40px;
+    font-size: small;
+    bottom: 1px;
+}
+.berry_img{
+    height: 300px;
+    width: 250px;
+    border-radius: 10px;
+}
+.one,.two,.three,.four{
+   position: absolute;
+   top: 300px;
+   left: 250px;
+   z-index: 150;
+}
+.dessert, .placing{
+    position: relative;
+    bottom: 60px;
+    left: 10px;
+    font-size: larger;
+    font-weight: 100;
+    color: rgb(255, 255, 255);
+}
+.play_sec{
+    color: white;
+}
+.four{
+    margin-left: 860px;
+}
+.three{
+    margin-left: 570px;
+}
+.two{
+   margin-left: 290px;
+}

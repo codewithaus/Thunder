@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+
+    <style>
+
+        body{
+            width: 100vw;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            background-attachment: fixed;
+            overflow-x: hidden;
+            overflow-y: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background:
+                radial-gradient(circle at 80% 20%, rgba(255, 0, 128, 0.288), transparent 50%),
+                radial-gradient(circle at 30% 70%, rgba(0, 255, 200, 0.25), transparent 50%),
+                linear-gradient(135deg, #020017 0%, #09092e 50%, #1b022b 100%);
+
+            background-size: 200% 200%;
+            animation-name: grading;
+            animation-duration: 5s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+        
+        @keyframes grading {
+            0%{
+                background-position: 0% 50%;
+            }
+            50%{
+                background-position: 100% 50%;
+            }
+            100%{
+                background-position: 0% 50%;
+            }
+        }
+
+        h1,h2{
+            color: rgba(255, 255, 255, 0.226);
+            font-size: 5rem;
+            -webkit-text-stroke: 1px #00ffc8;
+        }
+
+        h1{
+            font-size: 6rem;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <h1>10:28:00</h1>
+    <h2>Wait For The Dawn</h2>
+
+    <script>
+        const h1 = document.querySelector('h1');
+
+        setInterval(()=>{
+            let time = new Date();
+            h1.textContent = time.toLocaleTimeString();
+        },1000);
+
+    </script>
+</body>
+</html>

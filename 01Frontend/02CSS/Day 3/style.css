@@ -1,0 +1,80 @@
+body{
+    background-color: rgb(231, 194, 217);
+    /* font-size: 1vw; */
+    /* font-stretch; */
+    /* font font-variant: ; */
+}
+
+header {
+    color: rgb(228, 192, 150);
+    background-color: hsl(343, 20%, 50%);
+    font-family:"Gravitas One", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    text-transform:uppercase;
+}
+
+header > h3{
+    color: rgb(219, 170, 113);
+    text-transform: uppercase;
+}
+
+#css > h2{
+    font-family: "Noto Serif", serif;
+    font-weight: 200;
+    font-size: xx-large;
+    color: #659ad6;
+    
+}
+
+#css > p{
+    font-family: "Dancing Script", cursive;
+}
+
+#css > h3{
+    color: #e286f5;
+    font-family: "Noto Serif", serif;
+    font-weight: 200;
+    font-size:x-large;
+}
+
+#css > ul{
+    color: rgb(65, 62, 80);
+    font-variant: small-caps;
+}
+
+#js > h1{
+    color: #e4532f;
+    font-family: "Noto Serif", serif;
+    font-weight: 200;
+    font-size:xx-large;
+}
+
+#js > p{
+    font-family: "Dancing Script", cursive;
+}
+
+#js > h2{
+    color: rgb(201, 163, 87);
+    font-family: "Noto Serif", serif;
+    /* font-weight: 200; */
+}
+
+table{
+    width: 100%;
+    background-color: antiquewhite;
+}
+
+thead{
+    background-color: blue;
+    color: bisque;
+}
+
+#web_design > h2{
+    color: #5a3997;
+    font-family: "Noto Serif", serif;
+}
+ #web_design > p{
+    font-family: "Dancing Script", cursive;
+ }

@@ -1,0 +1,55 @@
+
+body{
+    background-color: antiquewhite;
+}
+.container{
+    height: 400px;
+    width: 450px;
+    background-color: lightcyan;
+    border-radius: 10px;
+}
+.img{
+    height: 300px;
+    width: 400px;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.name{
+    font-weight:bolder;
+    display: inline-block;
+    margin-left: 20px;
+}
+.rating{
+    display: inline-block;
+    background-color: green;
+    border-radius: 5px;
+    color: white;
+    margin-left: 200px;
+} 
+.dish{
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 0px;
+}
+.price{
+    display: inline-block;
+    margin-left: 150px;
+}
+.address{
+    display: inline-block;
+    margin-left: 20px;
+}
+.distance{
+    display: inline-block;
+    margin-left: 100px;
+}
+.container{
+    transition: 0.3s ease;
+}
+
+.container:hover{
+    box-shadow: 0 8px 20px;
+    transform: translate(2px);
+    cursor: pointer;
+}

@@ -1,0 +1,23 @@
+.header{
+    background-color:rgb(252, 227, 191);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+#heading{
+    text-align: center;
+    font-variant: small-caps;
+}
+.links{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+main{
+    padding-top: 200px;
+    font-style: italic;
+}
+#introduction:hover{
+    /* background-color: rgb(255, 215, 228); */
+    font-variant-caps: all-petite-caps;
+}

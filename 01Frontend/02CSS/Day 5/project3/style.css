@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    background-color: blue;
+    font-size: 0;
+}
+
+.first, .third{
+    display: inline-block;
+    height: 40vh;
+    width: 25vw;
+    background-color: white;
+}
+
+.second, .fourth{
+    display: inline-block;
+    height: 40vh;
+    width: 60vw;
+    background-color: white;
+}
+
+.third, .fourth{
+    margin-top: 20vh;
+}
+
+.second, .fourth{
+    margin-left: 13vw;
+}

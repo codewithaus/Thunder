@@ -1,0 +1,25 @@
+/* *{
+    color: aqua;
+    background-color:black;
+} */
+
+/* h1,h2,h3,p{
+    background-color: black;
+    color: aqua;
+} */
+
+/* Select by attribute */
+/* h2[draggable="true"]{
+    background-color: aqua;
+} */
+
+/* Select by descendent */
+section p{
+    background-color: aqua;
+}
+
+/* select by child */
+
+section > p{
+    color: red;
+}

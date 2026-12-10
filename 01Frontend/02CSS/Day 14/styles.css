@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+}
+
+.container{
+    background-color: wheat;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+}
+
+.box1, .box2{
+    height: 200px;
+    width: 200px;
+    background-color: orange;
+    font-size: 4rem;
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition-property: all;
+    transition-duration: 0.5s;
+    transition-timing-function: linear;
+}
+
+.box1:hover{
+    /* transform: translate(200px, -300px); */
+    /* transform: scale(2,3); */
+    /* transform: rotate(-360deg); */
+    /* transform: skew(40deg); */
+    /* transform: translate(200px,-300px) scale(2) rotate(20deg) skew(-10deg); */
+    transform: rotate(15deg);
+    transform-origin: bottom right;
+}
+
+.box2:hover{
+    /* transform: translate(200px, -300px); */
+    /* transform: scale(2,3); */
+    /* transform: rotate(-360deg); */
+    /* transform: skew(40deg); */
+    /* transform: translate(200px,-300px) scale(2) rotate(20deg) skew(-10deg); */
+    transform: rotate(15deg);
+}
+
+/* single translate: X axis */
+/* double value in translate: X axis, Y axis */
+/* X-axis: positive: right, else left */
+/* Y-axis: positive: bottom, else top */
+/* scale single value, it will scale by x */
+/* scale 2 values x and y, it will increase width by x times and height by y times */
+/* rotate the box: positive value: clockwise else anti clockwise if the value is negative */

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <style>
+        /* 1. Global Reset & Body Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            /* Deep Space Dark Premium Background */
+            background: radial-gradient(circle at 50% 50%, #1a1a2e 0%, #0f0f1a 100%);
+            overflow: hidden;
+        }
+
+        /* 2. Main Game Container using CSS Grid */
+        #container {
+            height: 400px; /* Aap apni marzi se chhota/bada kar sakte hain */
+            width: 400px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            
+            /* CSS Grid for perfect layout without gaps */
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            gap: 0; 
+            overflow: hidden;
+        }
+
+        /* 3. Grid Boxes (Docker) styling */
+        .docker {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Cyberpunk Style Borders */
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            cursor: pointer;
+            position: relative;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            background: transparent;
+        }
+
+        /* 4. Interactive UX: Hover Effects */
+        .docker:hover {
+            background: rgba(255, 255, 255, 0.02);
+            /* Inner liquid glow effect */
+            box-shadow: inset 0 0 20px rgba(0, 242, 254, 0.15);
+        }
+
+        /* Active click compression effect */
+        .docker:active {
+            transform: scale(0.96);
+        }
+
+        /* 5. X and O Marks Styling with Animations */
+        .docker::before {
+            font-size: 4rem;
+            font-weight: 800;
+            opacity: 0;
+            transform: scale(0);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* Neon Cyan X Player */
+        .docker.x-mark::before {
+            content: "X";
+            color: #00f2fe;
+            text-shadow: 0 0 10px #00f2fe, 0 0 30px rgba(0, 242, 254, 0.5);
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Neon Pink O Player */
+        .docker.o-mark::before {
+            content: "O";
+            color: #ff007f;
+            text-shadow: 0 0 10px #ff007f, 0 0 30px rgba(255, 0, 127, 0.5);
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        #heading{
+            font-weight: 600;
+            color: #00f2fe;
+            margin-bottom: 2rem;
+        }
+
+        #status{
+            margin-bottom: 2rem;
+            color: white;
+        }
+
+        #Btn{
+            margin-top: 2rem;
+            width: 150px;
+            padding: 0.5rem;
+            font-size: 1rem;
+            font-weight: 700;
+            background-color: #ff010100;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgb(0, 174, 255);
+        }
+
+        #Btn:active{
+            transform: scale(0.96);
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">Play Tic Tac Toe</h1>
+    <h2 id="status">Player X's Turn</h2>
+
+    <div id="container">
+        <div class="docker" id="0"></div>
+        <div class="docker" id="1"></div>
+        <div class="docker" id="2"></div>
+        
+        <div class="docker" id="3"></div>
+        <div class="docker" id="4"></div>
+        <div class="docker" id="5"></div>
+        
+        <div class="docker" id="6"></div>
+        <div class="docker" id="7"></div>
+        <div class="docker" id="8"></div>
+    </div>
+
+    <button id="Btn">Reset Game</button>
+
+    <script>
+        const arr = ["","","","","","","","",""];
+        // row: 012, 345, 678
+        // col: 036, 147, 258
+        // did: 048, 246
+
+        function checkWinner(player){
+            if(arr[0]=== player && arr[1]=== player && arr[2]=== player)
+               return true;
+            else if(arr[3]=== player && arr[4]=== player && arr[5]=== player)
+               return true;
+            else if(arr[6]=== player && arr[7]=== player && arr[8]=== player)
+               return true;
+            else if(arr[1]=== player && arr[4]=== player && arr[7]=== player)
+               return true;
+            else if(arr[2]=== player && arr[5]=== player && arr[8]=== player)
+               return true;
+            else if(arr[0]=== player && arr[4]=== player && arr[8]=== player)
+               return true;
+            else if(arr[2]=== player && arr[4]=== player && arr[6]=== player)
+               return true;
+            else
+               return false;
+        }
+
+
+        const boxes = document.querySelectorAll('.docker');
+        const Status = document.querySelector('#status');
+        const Button = document.querySelector('#Btn');
+        let gameOver = false;
+        let turn = 'X';
+
+        boxes.forEach((box) => {
+            box.addEventListener('click',()=>{
+
+                if(gameOver) return;
+
+                if(!box.classList.contains('x-mark') && !box.classList.contains('o-mark')){
+
+                    if(turn === 'X'){
+                        box.classList.add('x-mark');
+                        arr[box.id] = 'X';
+                        if(checkWinner(turn)){
+                            Status.textContent = `Player ${turn} won the match 🏆✨🎉`;
+                            gameOver = true
+                            return;
+                        }
+                        turn = 'O';
+                        Status.textContent = `Player ${turn}'s Turn`;
+                    }else {
+                        box.classList.add('o-mark');
+                        arr[box.id] = 'O';
+                        if(checkWinner(turn)){
+                            Status.textContent = `Player ${turn} won the match 🏆✨🎉`;
+                            gameOver = true;
+                            return;
+                        }
+                        turn = 'X';
+                        Status.textContent = `Player ${turn}'s Turn`;
+                    }
+                    
+                    if(!checkWinner('X') && !checkWinner('O') && !arr.includes("")){
+                        Status.textContent = "Match Draw 🤝";
+                        gameOver = true;
+                    }
+                }
+            });
+        });
+
+        Button.addEventListener('click',()=>{
+            window.location.reload();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+h1{
+    color: rgb(15, 156, 156);
+    font-family:'Courier New', Courier, monospace;
+    font-size:80px;
+    text-align: center;
+}
+
+body{
+   background-color: hsl(65, 80%, 50%);
+}
+h3{
+    color: #358b07;
+}
+
+ul{
+    font-variant: small-caps;
+}
+
+/* Method of changing colors:
+    1.rgb
+    2.name
+    3.hsl
+    4.Hexadecimal value
+    
+  Pixels size is determine by your device's size 
+    1.em, realative to parent font size
+    2.rem,relative to HTML font size
+    3.%, relative to parent font size*/
